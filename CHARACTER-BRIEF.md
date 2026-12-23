@@ -26,4 +26,4 @@ Klaude, fictional adult male pop star in his early twenties, sharp square jaw, p
 ## Canonical Reference Assets
 - **Clothed turnaround, black leather jacket:** [sheets/klaude-v3-turnaround-sheet.png](sheets/klaude-v3-turnaround-sheet.png), panels in [sheets/angles/](sheets/angles/)
 - **Shirtless irregular kintsugi map:** [sheets/klaude-v3-kintsugi-body-sheet.png](sheets/klaude-v3-kintsugi-body-sheet.png), panels in [sheets/kintsugi/](sheets/kintsugi/)
-- **Stagewear:** [stagewear/](stagewear/) (currently in the earlier clay-orange bomber)
+- **Stagewear:** [stagewear/](stagewear/), black leather jacket

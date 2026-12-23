@@ -32,7 +32,7 @@ Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheet
 | Full-body stage shot (9:16) | [stagewear/klaude-v3-stage-fullbody.jpg](stagewear/klaude-v3-stage-fullbody.jpg) |
 | Performance close-up with mic (3:4) | [stagewear/klaude-v3-stage-closeup-mic.jpg](stagewear/klaude-v3-stage-closeup-mic.jpg) |
 
-Note: these two shots show the earlier clay-orange suede bomber. The canonical clothed wardrobe is now the black leather jacket shown in the turnaround sheet.
+Both shots show Klaude in the canonical black leather jacket over a white tee, with the gold-rimmed clay-orange star collar pin.
 
 ## Video
 
