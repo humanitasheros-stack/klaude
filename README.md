@@ -18,7 +18,7 @@ All images and video in this kit are **AI-generated**.
 
 Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheets/kintsugi/).
 
-**Replicating the kintsugi:** see the [Kintsugi Replication Guide](CHARACTER-BRIEF.md#kintsugi-replication-guide) in the character brief. In short: irregular open branching rivers with pooled junctions, flush inlaid flat-lacquer gold (not raised 3D), left side only, and never a closed lattice, mesh or chain of cells. It also gives a proven three-step Nano Banana / inpainting workflow: bare-skin reset, full-frame inlaid pass using the front and back panels as material references, then restoring bare skin only over any loop-closing cross-bridges.
+**Replicating the kintsugi:** see the [Kintsugi Replication Guide](CHARACTER-BRIEF.md#kintsugi-replication-guide) in the character brief. In short: irregular open branching rivers with pooled junctions, flush inlaid flat-lacquer gold (not raised 3D), left side only, and never a closed lattice, mesh or chain of cells. Zero-closed-cell QA is a hard requirement on every angle (front, left profile, back) before a panel is marked canonical, and left-arm consistency is the top visual priority. It also gives a proven three-step Nano Banana / inpainting workflow: bare-skin reset, full-frame inlaid pass using the front and back panels as material references, then restoring bare skin only over any loop-closing cross-bridges.
 
 ## Quick start for creators
 
@@ -56,3 +56,7 @@ Both stagewear shots show Klaude in the canonical black leather jacket over a wh
 Klaude by Jeff Pratt ([@w_j_pratt](https://x.com/w_j_pratt)).
 
 Claudia Popstar is an open character by [@anabology](https://x.com/anabology) ([claudia.gallery](https://claudia.gallery)). Thank you to anabology for pioneering the open-character approach that inspired this release.
+
+## Independent Project / Non-Affiliation
+
+**Independent Project / Non-Affiliation:** Klaude is an original fictional AI character created by Jeff Pratt, inspired by the open-character community (including @anabology's Claudia). This project is completely independent and is not affiliated with, endorsed by, sponsored by, or associated with Anthropic, PBC or its Claude AI products. No Anthropic trademarks or logos are used in this repository.

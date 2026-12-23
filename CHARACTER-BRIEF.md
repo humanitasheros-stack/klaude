@@ -46,6 +46,10 @@ This three-step workflow produced the refined left-profile panel.
 2. **Full-frame inlaid flat-lacquer pass.** Redraw the kintsugi at 1:1 on the full frame, using both [sheets/kintsugi/01-front.jpg](sheets/kintsugi/01-front.jpg) and [sheets/kintsugi/03-back.jpg](sheets/kintsugi/03-back.jpg) as material references. Describe the gold as "flush inlaid flat gold lacquer." Avoid tiny zoomed crops as references, avoid "raised," "3D," "embossed" or "sculpted" wording, and avoid circular guide stamps or drawn guide overlays, which push the model toward repeating cells.
 3. **Open the loops (only if needed).** If the model still links cross-rungs into closed cells, restore the sub-pixel registered bare-skin layer from Step 1 only over the loop-closing cross-bridges. Every remaining gold pixel then stays genuine inlaid flat lacquer, and there are zero closed cells.
 
+### Zero-closed-cell QA and left-arm consistency
+- **Zero-closed-cell QA is a hard requirement on every angle.** Before any kintsugi panel or render is marked canonical, visually inspect the front, left profile and back views (and the stitched 3-angle sheet). Not a single closed diamond, oval, polygon loop or patch of lattice netting may remain on the arm, shoulder, chest or back. If any loop-closing cross-bridge remains, open it (Step 3) or regenerate until every angle passes.
+- **Left-arm consistency is the top visual priority.** The left arm is the most continuously visible part of the kintsugi, so it must read as the same arm from the front, left profile and back: the same open, asymmetric, melted 24k inlaid-lacquer primary rivers, flat pooled junctions and whisper-thin open hairline cracks, separated by wide expanses of plain bare skin. The zero-closed-cell left-profile panel (sheets/kintsugi/02-left-profile.jpg) is the gold-standard look for this.
+
 ### Quick check before accepting a render
 - Gold on his left side only; right side clean.
 - Open branching rivers with pooled junctions; no closed loops or cells.
