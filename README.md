@@ -34,7 +34,7 @@ Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheet
 | Full-body stage shot (9:16) | [stagewear/klaude-v3-stage-fullbody.jpg](stagewear/klaude-v3-stage-fullbody.jpg) |
 | Performance close-up with mic (3:4) | [stagewear/klaude-v3-stage-closeup-mic.jpg](stagewear/klaude-v3-stage-closeup-mic.jpg) |
 
-Both stagewear shots show Klaude in the canonical black leather jacket over a white tee, with the gold-rimmed clay-orange star collar pin on his anatomical right collar (viewer's left), and plain black leather sleeves with zero gold on them. His molten-gold kintsugi lives strictly on his bare left-side skin underneath the jacket.
+Both stagewear shots show Klaude in the canonical black leather jacket over a white tee, with the gold-rimmed clay-orange star collar pin on his anatomical right collar (viewer's left), and plain black leather sleeves with zero gold on them. His molten-gold kintsugi lives strictly on his bare left-side skin underneath the jacket, emerging continuously onto his bare left hand below the plain black leather cuff.
 
 ## Video
 
