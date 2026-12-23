@@ -32,7 +32,7 @@ Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheet
 | Full-body stage shot (9:16) | [stagewear/klaude-v3-stage-fullbody.jpg](stagewear/klaude-v3-stage-fullbody.jpg) |
 | Performance close-up with mic (3:4) | [stagewear/klaude-v3-stage-closeup-mic.jpg](stagewear/klaude-v3-stage-closeup-mic.jpg) |
 
-Both shots show Klaude in the canonical black leather jacket over a white tee, with the gold-rimmed clay-orange star collar pin.
+Both stagewear shots show Klaude in the canonical black leather jacket over a white tee, with the gold-rimmed clay-orange star collar pin on his anatomical right collar (viewer's left), and an intentional molten-gold kintsugi decal on the outside of his anatomical left black leather sleeve (viewer's right), echoing the inlaid gold kintsugi on his bare left arm beneath.
 
 ## Video
 
