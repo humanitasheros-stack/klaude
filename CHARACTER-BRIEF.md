@@ -4,7 +4,7 @@
 **Identity:** Klaude (with a K), a fictional adult male AI pop star, twin brother of Claudia Popstar (`@claudia_popstar`).
 
 ## Core Visual Anchors (Non-Negotiable)
-- **Face & Expression:** Sharp square masculine jaw, pale icy blue-grey eyes, natural light freckles across the bridge of the nose and cheeks, cool deadpan direct gaze.
+- **Face & Expression:** Sharp square masculine jaw, pale icy blue-grey eyes, medium freckles across the bridge of the nose and cheeks, cool deadpan direct gaze.
 - **Hair:** Tight close-cropped dark black-brown textured top sitting close to the head, clean skin-tapered fade on the sides and nape, and a **subtle, gentle widow's peak** at center forehead.
 - **Hair Kintsugi:** **Fine, delicate, whisper-thin 24k molten-gold kintsugi threads** starting from the subtle widow's peak and flowing along **Klaude's left side** (viewer's right in front views), keeping the dark hair dominant. His right side stays pure dark hair, with no gold streak.
 - **Ears:** Completely **bare and unadorned**: zero earrings, zero studs, zero piercings.
@@ -21,7 +21,7 @@
 A starting point for image or video prompts. Attach a reference sheet alongside it.
 
 ```
-Klaude, fictional adult male pop star in his early twenties, sharp square jaw, pale icy blue-grey eyes, natural light freckles, cool deadpan gaze, tight close-cropped dark textured top with clean tapered fade, subtle widow's peak, fine delicate 24k molten-gold kintsugi threads on his left side of the hair only, completely bare ears with no earrings. On bare skin only: bold, irregular, flush inlaid flat-lacquer 24k molten-gold kintsugi fracture lines with organic pooled gold junctions and a few faint hairline cracks, on his left forearm, left arm, left shoulder, left collarbone, upper left chest and left upper back only; his right side clean bare skin; open branching cracks, no lattice or net pattern. Clothed: clean fitted black leather jacket with silver zipper, worn open over a crisp white crew-neck tee, gold-rimmed clay-orange 5-point star collar pin on his right collar (viewer's left); on stage the jacket is plain black leather with zero gold on the sleeves. Photorealistic.
+Klaude, fictional adult male pop star in his early twenties, sharp square jaw, pale icy blue-grey eyes, medium freckles, cool deadpan gaze, tight close-cropped dark textured top with clean tapered fade, subtle widow's peak, fine delicate 24k molten-gold kintsugi threads on his left side of the hair only, completely bare ears with no earrings. On bare skin only: bold, irregular, flush inlaid flat-lacquer 24k molten-gold kintsugi fracture lines with organic pooled gold junctions and a few faint hairline cracks, on his left forearm, left arm, left shoulder, left collarbone, upper left chest and left upper back only; his right side clean bare skin; open branching cracks, no lattice or net pattern. Clothed: clean fitted black leather jacket with silver zipper, worn open over a crisp white crew-neck tee, gold-rimmed clay-orange 5-point star collar pin on his right collar (viewer's left); on stage the jacket is plain black leather with zero gold on the sleeves. Photorealistic.
 ```
 
 ## Kintsugi Replication Guide
