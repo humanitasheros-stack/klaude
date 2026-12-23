@@ -1,0 +1,17 @@
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
+
+# Working files that should never ship with the public kit
+refs/
+attempts/
+qa-*.jpg
+stitch.py
+CARBON-PROMPT.txt
+X-LAUNCH-POST-DRAFT.md
+*-nanobanana.png

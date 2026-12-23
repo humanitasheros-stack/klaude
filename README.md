@@ -1,0 +1,56 @@
+# Klaude · Open Character Kit (v3)
+
+**Klaude** (with a K) is an original open character by **Jeff Pratt ([@w_j_pratt](https://x.com/w_j_pratt))**: a fictional adult AI pop star, and the twin brother of Claudia Popstar. He is released in the spirit of Claudia's open-character world.
+
+**Not an official Claudia or anabology release.** Not affiliated with Anthropic.
+
+All images and video in this kit are **AI-generated**.
+
+## Reference sheets
+
+**5-angle clothed turnaround**: front, left 3/4, right 3/4, left profile, right profile, in the black leather jacket over a white tee with the gold-rimmed clay-orange star collar pin.
+
+![Klaude v3 canonical turnaround](sheets/klaude-v3-turnaround-sheet.png)
+
+**3-angle kintsugi body map**: shirtless front, left profile, back, showing the irregular molten-gold kintsugi on his left side.
+
+![Klaude v3 kintsugi map](sheets/klaude-v3-kintsugi-body-sheet.png)
+
+Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheets/kintsugi/).
+
+## Quick start for creators
+
+1. Read [CHARACTER-BRIEF.md](CHARACTER-BRIEF.md) for the short list of anchors that make Klaude himself, plus prompt anchors you can paste into an image or video model.
+2. Attach one or both reference sheets, or the individual panel closest to the angle you want, as reference images.
+3. Start your prompt from the anchors in the brief, then change the pose, setting, lighting, and story however you like.
+4. Check [USE.md](USE.md) for the open-character terms: keep him an adult, nothing explicit, say when something is AI-made, and release under your own name.
+
+## Stagewear
+
+| Asset | File |
+|---|---|
+| Full-body stage shot (9:16) | [stagewear/klaude-v3-stage-fullbody.jpg](stagewear/klaude-v3-stage-fullbody.jpg) |
+| Performance close-up with mic (3:4) | [stagewear/klaude-v3-stage-closeup-mic.jpg](stagewear/klaude-v3-stage-closeup-mic.jpg) |
+
+Note: these two shots show the earlier clay-orange suede bomber. The canonical clothed wardrobe is now the black leather jacket shown in the turnaround sheet.
+
+## Video
+
+[video/klaude-intro-option-b-animatic-v1.mp4](video/klaude-intro-option-b-animatic-v1.mp4) is the **Option B intro, v1 voiced animatic** (1080×1920, 11 s). It is a timing and audio blueprint built on earlier v2 stills: Klaude's face and mouth stay still while he speaks, and the opening is a 2D zoom. It is not the final v3 intro.
+
+## Character and terms
+
+- [CHARACTER-BRIEF.md](CHARACTER-BRIEF.md): the locked v3 design anchors and prompt anchors.
+- [USE.md](USE.md): open-character terms.
+
+## Norms
+
+- **Adult, always.** Klaude is a fictional adult in his early twenties. Nothing that reads under-age.
+- **Non-explicit.** The shirtless kintsugi reference is a character-design reference, not explicit content.
+- **Disclose AI.** If work made with Klaude is AI-generated, say so.
+
+## Credit
+
+Klaude by Jeff Pratt ([@w_j_pratt](https://x.com/w_j_pratt)).
+
+Claudia Popstar is an open character by [@anabology](https://x.com/anabology) ([claudia.gallery](https://claudia.gallery)). Thank you to anabology for pioneering the open-character approach that inspired this release.
