@@ -42,7 +42,7 @@ On stage, Klaude's black leather jacket is plain black leather with zero gold on
 ### Proven workflow (Nano Banana / inpainting)
 This three-step workflow produced the refined left-profile panel.
 
-1. **Bare-skin reset.** On the target angle, first remove the existing gold so the skin, pose and lighting are clean. This gives a registered bare-skin layer to fall back on.
+1. **Bare-skin reset.** On the target angle, first remove the existing gold so the skin, pose and lighting are clean. This gives a registered bare-skin layer to fall back on. Ready-made bare-skin base canvases (body kintsugi removed, canonical left-side gold hair threads kept) are in [sheets/base/](sheets/base/): `01-front-bare.jpg`, `02-left-profile-bare.jpg`, `03-back-bare.jpg`, for repainting or LoRA training.
 2. **Full-frame inlaid flat-lacquer pass.** Redraw the kintsugi at 1:1 on the full frame, using both [sheets/kintsugi/01-front.jpg](sheets/kintsugi/01-front.jpg) and [sheets/kintsugi/03-back.jpg](sheets/kintsugi/03-back.jpg) as material references. Describe the gold as "flush inlaid flat gold lacquer." Avoid tiny zoomed crops as references, avoid "raised," "3D," "embossed" or "sculpted" wording, and avoid circular guide stamps or drawn guide overlays, which push the model toward repeating cells.
 3. **Open the loops (only if needed).** If the model still links cross-rungs into closed cells, restore the sub-pixel registered bare-skin layer from Step 1 only over the loop-closing cross-bridges. Every remaining gold pixel then stays genuine inlaid flat lacquer, and there are zero closed cells.
 
@@ -55,7 +55,7 @@ This three-step workflow produced the refined left-profile panel.
 - Open branching rivers with pooled junctions; no closed loops or cells.
 - Flush inlaid flat-lacquer finish, not raised 3D.
 - Bold body lines, fine hair threads.
-- Bare ears, pale blue-grey eyes, freckles, square jaw.
+- Bare ears, pale blue-grey eyes, medium freckles, square jaw.
 
 ## Canonical Reference Assets
 - **Clothed turnaround, black leather jacket:** [sheets/klaude-v3-turnaround-sheet.png](sheets/klaude-v3-turnaround-sheet.png), panels in [sheets/angles/](sheets/angles/)
