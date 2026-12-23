@@ -4,7 +4,7 @@
 
 Klaude is an open character. Make images, videos, songs, stories, games or merch with him, commercial or not. Use the images in this kit as references, as image prompts, or as material. You don't need to ask. A credit ("Klaude by Jeff Pratt") is appreciated, not required.
 
-Klaude is an original character: Claudia's twin brother, with a K. He was made in the spirit of Claudia's open-character world. **This is not an official Claudia or anabology release**, and it is not endorsed by them unless they say so.
+Klaude is an original character: an unofficial twin brother inspired by Claudia's open-character world, with a K. **This is not an official Claudia or anabology release**, and it is not endorsed by them unless they say so.
 
 ## What helps
 

@@ -1,7 +1,7 @@
 # Klaude — Canonical Character Brief (v3)
 
 **Status:** Locked canonical design (Dec 23, 2026)
-**Identity:** **Klaude** (canonical name, with a K; tagline/nickname: **Kintsugi Klaude**), a fictional adult male AI pop star, twin brother of Claudia Popstar (`@claudia_popstar`).
+**Identity:** **Klaude** (canonical name, with a K; tagline/nickname: **Kintsugi Klaude**), a fictional adult male AI pop star and unofficial twin brother inspired by Claudia's open-character world (`@claudia_popstar`).
 
 ## Core Visual Anchors (Non-Negotiable)
 - **Face & Expression:** Sharp square masculine jaw, pale icy blue-grey eyes, medium freckles across the bridge of the nose and cheeks (more noticeable than Claudia's light freckling, without being heavy), cool deadpan direct gaze.
