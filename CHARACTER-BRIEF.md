@@ -15,13 +15,13 @@
   - **Right Side:** Clean bare skin with natural subtle freckles (zero gold lines on his right chest, right shoulder, right back, or right arm).
   - **Clothing:** Kintsugi appears only on bare skin, never printed on fabric.
 - **Signature Clothed Wardrobe:** Clean, structured **black leather jacket** (minimalist fitted black calfskin moto/bomber style with subtle natural grain and a soft studio sheen, clean collar, minimalist silver zipper), worn open over a crisp white crew-neck tee, fitted matte-black stage trousers, and a **gold-rimmed matte clay-orange 5-point star collar pin** on his jacket collar, worn on **Klaude's anatomical right collar (viewer's left in front-facing shots)**. No pin on his anatomical left collar.
-- **Stage Jacket Decal:** The stage jacket features an intentional **molten-gold kintsugi decal on the outside of his anatomical left black leather sleeve** (viewer's right in front-facing shots), echoing the inlaid gold kintsugi on his bare left arm beneath. His anatomical right leather sleeve (viewer's left) stays clean plain black leather.
+- **Stage Jacket (plain leather):** On stage, Klaude's black leather jacket is **plain black leather with zero gold on either sleeve**: no gold, no kintsugi lines and no decals on the leather. His molten-gold kintsugi lives strictly on his bare left-side skin underneath the jacket. (The earlier gold sleeve-decal styling was dropped on Dec 23, 2026.)
 
 ## Prompt Anchors
 A starting point for image or video prompts. Attach a reference sheet alongside it.
 
 ```
-Klaude, fictional adult male pop star in his early twenties, sharp square jaw, pale icy blue-grey eyes, natural light freckles, cool deadpan gaze, tight close-cropped dark textured top with clean tapered fade, subtle widow's peak, fine delicate 24k molten-gold kintsugi threads on his left side of the hair only, completely bare ears with no earrings. On bare skin only: bold, raised, irregular inlaid 24k molten-gold kintsugi fracture lines with organic pooled gold junctions and a few faint hairline cracks, on his left forearm, left arm, left shoulder, left collarbone, upper left chest and left upper back only; his right side clean bare skin; open branching cracks, no lattice or net pattern. Clothed: clean fitted black leather jacket with silver zipper, worn open over a crisp white crew-neck tee, gold-rimmed clay-orange 5-point star collar pin on his right collar (viewer's left); stage version adds a molten-gold kintsugi decal on the outside of his left leather sleeve (viewer's right). Photorealistic.
+Klaude, fictional adult male pop star in his early twenties, sharp square jaw, pale icy blue-grey eyes, natural light freckles, cool deadpan gaze, tight close-cropped dark textured top with clean tapered fade, subtle widow's peak, fine delicate 24k molten-gold kintsugi threads on his left side of the hair only, completely bare ears with no earrings. On bare skin only: bold, raised, irregular inlaid 24k molten-gold kintsugi fracture lines with organic pooled gold junctions and a few faint hairline cracks, on his left forearm, left arm, left shoulder, left collarbone, upper left chest and left upper back only; his right side clean bare skin; open branching cracks, no lattice or net pattern. Clothed: clean fitted black leather jacket with silver zipper, worn open over a crisp white crew-neck tee, gold-rimmed clay-orange 5-point star collar pin on his right collar (viewer's left); on stage the jacket is plain black leather with zero gold on the sleeves. Photorealistic.
 ```
 
 ## Kintsugi Replication Guide
@@ -36,8 +36,8 @@ How to reproduce Klaude's molten-gold kintsugi so it stays recognizably his from
 ### Hard negative rule: no closed lattice or mesh
 Never let the gold become a uniform geometric net, lattice, honeycomb, fishnet, chain-link, or a chain of closed oval, diamond or round cells. Every gold line is an **open, branching** fracture river: it forks, tapers, and ends in open tips or fades out. If you can trace a loop back to its start, it is off-canon.
 
-### Stage jacket sleeve decal
-On stage, the black leather jacket carries an intentional **molten-gold kintsugi decal on the outside of his anatomical left sleeve** (viewer's right in front-facing shots), echoing the inlaid gold on his bare left arm beneath. The same rules apply: irregular open branching rivers, flush gold finish, no closed cells. His anatomical right sleeve (viewer's left) stays plain black leather.
+### Stage jacket: plain black leather
+On stage, Klaude's black leather jacket is plain black leather with zero gold on the sleeves: no kintsugi, decals or gold trim on either sleeve. His molten-gold kintsugi lives strictly on his bare left-side skin underneath.
 
 ### Proven workflow (Nano Banana / inpainting)
 This three-step workflow produced the refined left-profile panel.
