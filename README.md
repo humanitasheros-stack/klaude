@@ -1,6 +1,8 @@
 # Klaude · Open Character Kit (v3)
 
-**Klaude** (with a K) is an original open character by **Jeff Pratt ([@w_j_pratt](https://x.com/w_j_pratt))**: a fictional adult AI pop star, and the twin brother of Claudia Popstar. He is released in the spirit of Claudia's open-character world.
+*Kintsugi Klaude — Claudia's twin brother.*
+
+**Klaude** (with a K; also nicknamed **Kintsugi Klaude**) is an original open character by **Jeff Pratt ([@w_j_pratt](https://x.com/w_j_pratt))**: a fictional adult AI pop star, and the twin brother of Claudia Popstar. He is released in the spirit of Claudia's open-character world.
 
 **Not an official Claudia or anabology release.** Not affiliated with Anthropic.
 

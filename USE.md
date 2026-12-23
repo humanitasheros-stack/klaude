@@ -1,6 +1,6 @@
 # Use Klaude
 
-Klaude is an open character by Jeff Pratt (@w_j_pratt). What you can do with him and the images in this kit, and what isn't covered.
+**Klaude** (tagline/nickname: **Kintsugi Klaude**) is an open character by Jeff Pratt (@w_j_pratt). What you can do with him and the images in this kit, and what isn't covered.
 
 Klaude is an open character. Make images, videos, songs, stories, games or merch with him, commercial or not. Use the images in this kit as references, as image prompts, or as material. You don't need to ask. A credit ("Klaude by Jeff Pratt") is appreciated, not required.
 
