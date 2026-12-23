@@ -4,7 +4,7 @@
 **Identity:** Klaude (with a K), a fictional adult male AI pop star, twin brother of Claudia Popstar (`@claudia_popstar`).
 
 ## Core Visual Anchors (Non-Negotiable)
-- **Face & Expression:** Sharp square masculine jaw, pale icy blue-grey eyes, medium freckles across the bridge of the nose and cheeks, cool deadpan direct gaze.
+- **Face & Expression:** Sharp square masculine jaw, pale icy blue-grey eyes, medium freckles across the bridge of the nose and cheeks (more noticeable than Claudia's light freckling, without being heavy), cool deadpan direct gaze.
 - **Hair:** Tight close-cropped dark black-brown textured top sitting close to the head, clean skin-tapered fade on the sides and nape, and a **subtle, gentle widow's peak** at center forehead.
 - **Hair Kintsugi:** **Fine, delicate, whisper-thin 24k molten-gold kintsugi threads** starting from the subtle widow's peak and flowing along **Klaude's left side** (viewer's right in front views), keeping the dark hair dominant. His right side stays pure dark hair, with no gold streak.
 - **Ears:** Completely **bare and unadorned**: zero earrings, zero studs, zero piercings.
