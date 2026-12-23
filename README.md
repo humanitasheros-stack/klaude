@@ -18,6 +18,8 @@ All images and video in this kit are **AI-generated**.
 
 Individual panels: [sheets/angles/](sheets/angles/) and [sheets/kintsugi/](sheets/kintsugi/).
 
+**Replicating the kintsugi:** see the [Kintsugi Replication Guide](CHARACTER-BRIEF.md#kintsugi-replication-guide) in the character brief. In short: irregular open branching rivers with pooled junctions, flush inlaid flat-lacquer gold (not raised 3D), left side only, and never a closed lattice, mesh or chain of cells. It also gives a proven three-step Nano Banana / inpainting workflow: bare-skin reset, full-frame inlaid pass using the front and back panels as material references, then restoring bare skin only over any loop-closing cross-bridges.
+
 ## Quick start for creators
 
 1. Read [CHARACTER-BRIEF.md](CHARACTER-BRIEF.md) for the short list of anchors that make Klaude himself, plus prompt anchors you can paste into an image or video model.

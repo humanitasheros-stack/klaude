@@ -24,6 +24,35 @@ A starting point for image or video prompts. Attach a reference sheet alongside 
 Klaude, fictional adult male pop star in his early twenties, sharp square jaw, pale icy blue-grey eyes, natural light freckles, cool deadpan gaze, tight close-cropped dark textured top with clean tapered fade, subtle widow's peak, fine delicate 24k molten-gold kintsugi threads on his left side of the hair only, completely bare ears with no earrings. On bare skin only: bold, raised, irregular inlaid 24k molten-gold kintsugi fracture lines with organic pooled gold junctions and a few faint hairline cracks, on his left forearm, left arm, left shoulder, left collarbone, upper left chest and left upper back only; his right side clean bare skin; open branching cracks, no lattice or net pattern. Clothed: clean fitted black leather jacket with silver zipper, worn open over a crisp white crew-neck tee, gold-rimmed clay-orange 5-point star collar pin on his right collar (viewer's left); stage version adds a molten-gold kintsugi decal on the outside of his left leather sleeve (viewer's right). Photorealistic.
 ```
 
+## Kintsugi Replication Guide
+
+How to reproduce Klaude's molten-gold kintsugi so it stays recognizably his from image to image. Use the kintsugi map panels in [sheets/kintsugi/](sheets/kintsugi/) as the material reference.
+
+### What the kintsugi is
+- **Irregular, mixed line weights.** A few bold primary fracture rivers, with organic pooled gold repair junctions where rivers meet or were repaired over time (collarbone/shoulder, sternum, arm), plus delicate hairline secondary cracks that fade into bare skin. The widths vary along each line, like a real break.
+- **Inlaid, flat-lacquer gold.** The gold sits flush in the skin like gold lacquer filling a crack in repaired ceramic: a flat, smooth gold fill with a soft metallic sheen. It is not a raised, sculpted, embossed or beaded 3D ridge. "Bold" in this brief means the line weight, not height.
+- **Continuous gold geography, strictly asymmetric.** The gold runs from the left forearm up the left arm, across the left deltoid and shoulder, onto the left collarbone and upper left chest toward the sternum, over the left shoulder blade and upper back, and trails up the back-left of the neck. His right side stays clean bare skin. The hair threads are fine and delicate and stay on his left side of the hair only.
+
+### Hard negative rule: no closed lattice or mesh
+Never let the gold become a uniform geometric net, lattice, honeycomb, fishnet, chain-link, or a chain of closed oval, diamond or round cells. Every gold line is an **open, branching** fracture river: it forks, tapers, and ends in open tips or fades out. If you can trace a loop back to its start, it is off-canon.
+
+### Stage jacket sleeve decal
+On stage, the black leather jacket carries an intentional **molten-gold kintsugi decal on the outside of his anatomical left sleeve** (viewer's right in front-facing shots), echoing the inlaid gold on his bare left arm beneath. The same rules apply: irregular open branching rivers, flush gold finish, no closed cells. His anatomical right sleeve (viewer's left) stays plain black leather.
+
+### Proven workflow (Nano Banana / inpainting)
+This three-step workflow produced the refined left-profile panel.
+
+1. **Bare-skin reset.** On the target angle, first remove the existing gold so the skin, pose and lighting are clean. This gives a registered bare-skin layer to fall back on.
+2. **Full-frame inlaid flat-lacquer pass.** Redraw the kintsugi at 1:1 on the full frame, using both [sheets/kintsugi/01-front.jpg](sheets/kintsugi/01-front.jpg) and [sheets/kintsugi/03-back.jpg](sheets/kintsugi/03-back.jpg) as material references. Describe the gold as "flush inlaid flat gold lacquer." Avoid tiny zoomed crops as references, avoid "raised," "3D," "embossed" or "sculpted" wording, and avoid circular guide stamps or drawn guide overlays, which push the model toward repeating cells.
+3. **Open the loops (only if needed).** If the model still links cross-rungs into closed cells, restore the sub-pixel registered bare-skin layer from Step 1 only over the loop-closing cross-bridges. Every remaining gold pixel then stays genuine inlaid flat lacquer, and there are zero closed cells.
+
+### Quick check before accepting a render
+- Gold on his left side only; right side clean.
+- Open branching rivers with pooled junctions; no closed loops or cells.
+- Flush inlaid flat-lacquer finish, not raised 3D.
+- Bold body lines, fine hair threads.
+- Bare ears, pale blue-grey eyes, freckles, square jaw.
+
 ## Canonical Reference Assets
 - **Clothed turnaround, black leather jacket:** [sheets/klaude-v3-turnaround-sheet.png](sheets/klaude-v3-turnaround-sheet.png), panels in [sheets/angles/](sheets/angles/)
 - **Shirtless irregular kintsugi map:** [sheets/klaude-v3-kintsugi-body-sheet.png](sheets/klaude-v3-kintsugi-body-sheet.png), panels in [sheets/kintsugi/](sheets/kintsugi/)

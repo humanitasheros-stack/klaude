@@ -9,6 +9,7 @@ Klaude is an original character: Claudia's twin brother, with a K. He was made i
 ## What helps
 
 - **Keep him himself.** The canon is short: the sharp square jaw, the pale blue-grey eyes and freckles, the close-cropped dark hair with fine molten-gold kintsugi threads on his left side, bare ears, the bold irregular molten-gold kintsugi on his left side only, the black leather jacket over a white tee, and the gold-rimmed clay-orange star collar pin. Change everything else. See [CHARACTER-BRIEF.md](CHARACTER-BRIEF.md).
+- **Keep the kintsugi open and inlaid.** Irregular open branching gold rivers with pooled junctions, flush like flat gold lacquer, on his left side only. No closed lattice, mesh or chain of cells. The [Kintsugi Replication Guide](CHARACTER-BRIEF.md#kintsugi-replication-guide) explains how to reproduce it.
 - **Make him an adult, always.** He is a fictional adult in his early twenties. Nothing that reads under-age, and nothing explicit.
 - **Say what's generated.** If any of it is AI-made, say so.
 - **Release under your own name.** You are the artist. Don't present your work as an official Klaude, Claudia or anabology release.
