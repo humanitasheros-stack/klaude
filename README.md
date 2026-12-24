@@ -8,6 +8,17 @@
 
 All images and video in this kit are **AI-generated**.
 
+## Watch: KLAUDE — Reborn (60s Intro Mini-Film)
+
+[![Watch KLAUDE — Reborn (60s Intro Mini-Film)](media/klaude-reborn-intro-thumb.jpg)](https://github.com/humanitasheros-stack/klaude/releases/tag/v1.0-reborn-intro)
+
+**KLAUDE / Reborn** — *An unofficial twin of Claudia · open character · AI made*
+
+The locked 60-second intro mini-film (1920×1080, 24 fps, symphonic audio), closing on the **KLAUDE / Reborn** title cards.
+
+- **Watch on the release page:** [KLAUDE — Reborn (60s Intro Mini-Film)](https://github.com/humanitasheros-stack/klaude/releases/tag/v1.0-reborn-intro)
+- **Direct MP4 download:** [Klaude-Reborn-Intro-60s-1080p-FINAL.mp4](https://github.com/humanitasheros-stack/klaude/releases/download/v1.0-reborn-intro/Klaude-Reborn-Intro-60s-1080p-FINAL.mp4) (90 MB)
+
 ## Reference sheets
 
 **5-angle clothed turnaround**: front, left 3/4, right 3/4, left profile, right profile, in the black leather jacket over a white tee with the gold-rimmed clay-orange star collar pin.
